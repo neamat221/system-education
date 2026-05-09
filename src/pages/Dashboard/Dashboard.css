@@ -1,0 +1,398 @@
+.dashboard {
+    padding: 40px 0 80px;
+}
+
+.dashboard__inner {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+}
+
+.dashboard__main {
+    flex: 1;
+    min-width: 0;
+}
+
+.dashboard__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.dashboard__greeting {
+    font-family: var(--font-display);
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 6px;
+}
+
+.dashboard__subtext {
+    color: var(--text-secondary);
+    font-size: 15px;
+}
+
+.dashboard__header-stats {
+    display: flex;
+    gap: 16px;
+}
+
+.header-stat {
+    background: white;
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius-md);
+    padding: 16px 20px;
+    text-align: center;
+    min-width: 90px;
+}
+
+.header-stat__value {
+    display: block;
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--navy);
+    line-height: 1;
+    margin-bottom: 6px;
+}
+
+.header-stat__label {
+    font-size: 12px;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+
+/* Weekly Goal */
+
+.weekly-goal {
+    background: var(--navy);
+    border-radius: var(--radius-md);
+    padding: 28px;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.weekly-goal__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.weekly-goal__top h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.weekly-goal__top p {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.weekly-goal__percent {
+    font-family: var(--font-display);
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--accent);
+}
+
+.weekly-goal__bar {
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.weekly-goal__fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent), var(--accent-light));
+    border-radius: 4px;
+    transition: width 0.8s ease;
+}
+
+.weekly-goal__days {
+    display: flex;
+    gap: 8px;
+    align-items: flex-end;
+}
+
+.weekly-goal__day {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.weekly-goal__day-bar {
+    width: 100%;
+    max-width: 32px;
+    background: rgba(245, 166, 35, 0.3);
+    border-radius: 4px;
+    min-height: 4px;
+    transition: height 0.5s ease;
+}
+
+.weekly-goal__day span {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.4);
+    font-weight: 600;
+}
+
+
+/* Dashboard sections */
+
+.dashboard__section {
+    margin-bottom: 48px;
+}
+
+.dashboard__section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.dashboard__section-header h2 {
+    font-family: var(--font-display);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.dashboard__section-count {
+    font-size: 13px;
+    color: var(--text-light);
+    background: var(--gray-100);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+
+/* Continue cards */
+
+.continue-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.continue-card {
+    background: white;
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius-md);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    transition: all 0.2s;
+}
+
+.continue-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.continue-card__icon {
+    width: 48px;
+    height: 48px;
+    background: var(--navy);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.continue-card__body {
+    flex: 1;
+    min-width: 0;
+}
+
+.continue-card__course {
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--navy);
+    margin: 0 0 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.continue-card__lesson {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.continue-card__progress {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.continue-card__bar {
+    flex: 1;
+    height: 5px;
+    background: var(--gray-200);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.continue-card__fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--teal), var(--teal-light));
+    border-radius: 3px;
+}
+
+.continue-card__progress span {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    width: 32px;
+    text-align: right;
+}
+
+.continue-card__meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.continue-card__time {
+    font-size: 12px;
+    color: var(--text-light);
+}
+
+.continue-card__btn {
+    padding: 8px 16px;
+    background: var(--navy);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s;
+    font-family: var(--font-body);
+}
+
+.continue-card__btn:hover {
+    background: var(--indigo);
+}
+
+
+/* Courses grid small */
+
+.courses-grid-sm {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+
+/* Achievements */
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.achievement-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid var(--card-border);
+    position: relative;
+    transition: all 0.2s;
+}
+
+.achievement-card:hover {
+    box-shadow: var(--shadow-sm);
+}
+
+.achievement-card--locked {
+    opacity: 0.45;
+    filter: grayscale(0.4);
+}
+
+.achievement-card__icon {
+    font-size: 28px;
+    flex-shrink: 0;
+}
+
+.achievement-card__title {
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--navy);
+    margin: 0 0 3px;
+}
+
+.achievement-card__desc {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.achievement-card__check {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    width: 20px;
+    height: 20px;
+    background: var(--teal);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+@media (max-width: 900px) {
+    .dashboard__inner {
+        flex-direction: column;
+    }
+    .achievements-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard__header {
+        flex-direction: column;
+    }
+    .dashboard__header-stats {
+        width: 100%;
+        justify-content: space-between;
+    }
+    .achievements-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .continue-card {
+        flex-wrap: wrap;
+    }
+    .continue-card__meta {
+        flex-direction: row;
+        align-items: center;
+        width: 100%;
+        justify-content: space-between;
+    }
+}

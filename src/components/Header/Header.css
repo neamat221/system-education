@@ -1,0 +1,217 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    padding: 0;
+    transition: all 0.3s ease;
+    background: transparent;
+}
+
+.header--scrolled {
+    background: rgba(248, 246, 240, 0.92);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(10, 15, 46, 0.08);
+    box-shadow: 0 4px 24px rgba(10, 15, 46, 0.06);
+}
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+}
+
+.header__logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.header__logo-mark {
+    width: 40px;
+    height: 40px;
+    background: var(--navy);
+    color: var(--accent);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.header__logo-text {
+    font-family: var(--font-display);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--navy);
+    letter-spacing: -0.02em;
+}
+
+.header__nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.header__nav-link {
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.header__nav-link:hover,
+.header__nav-link--active {
+    background: rgba(10, 15, 46, 0.06);
+    color: var(--navy);
+}
+
+.header__nav-link--active {
+    font-weight: 600;
+}
+
+.header__actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header__points {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 14px;
+    background: rgba(245, 166, 35, 0.12);
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--navy);
+}
+
+.header__points-icon {
+    font-size: 15px;
+}
+
+.header__avatar {
+    width: 40px;
+    height: 40px;
+    background: var(--navy);
+    color: var(--accent);
+    border: none;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    font-family: var(--font-body);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.header__avatar:hover {
+    background: var(--indigo);
+    transform: scale(1.05);
+}
+
+.header__btn {
+    padding: 9px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.header__btn--ghost {
+    background: transparent;
+    color: var(--navy);
+    border: 1.5px solid var(--gray-200);
+}
+
+.header__btn--ghost:hover {
+    background: var(--gray-100);
+}
+
+.header__btn--primary {
+    background: var(--navy);
+    color: var(--white);
+    border: none;
+}
+
+.header__btn--primary:hover {
+    background: var(--indigo);
+    transform: translateY(-1px);
+}
+
+.header__hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.header__hamburger span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: var(--navy);
+    border-radius: 2px;
+    transition: all 0.3s;
+    transform-origin: left center;
+}
+
+.header__hamburger--open span:nth-child(1) {
+    transform: rotate(45deg) translate(0, -1px);
+}
+
+.header__hamburger--open span:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+}
+
+.header__hamburger--open span:nth-child(3) {
+    transform: rotate(-45deg) translate(0, 1px);
+}
+
+@media (max-width: 768px) {
+    .header__nav {
+        display: none;
+        position: fixed;
+        top: 80px;
+        left: 0;
+        right: 0;
+        background: var(--off-white);
+        flex-direction: column;
+        padding: 20px 24px 32px;
+        border-bottom: 1px solid var(--card-border);
+        box-shadow: var(--shadow-md);
+        gap: 4px;
+        align-items: stretch;
+    }
+    .header__nav--open {
+        display: flex;
+    }
+    .header__nav-link {
+        padding: 14px 16px;
+        font-size: 16px;
+    }
+    .header__hamburger {
+        display: flex;
+    }
+    .header__points {
+        display: none;
+    }
+}
